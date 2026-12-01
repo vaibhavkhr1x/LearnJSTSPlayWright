@@ -1,0 +1,4 @@
+let arr = ["mango", "banana", "apple", "kiwi"];
+console.log(arr.length);
+console.log(arr.at(2));
+console.log(arr.at[-1]);
