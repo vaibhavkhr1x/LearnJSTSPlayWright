@@ -11,3 +11,4 @@ let results2 = numbers.filter(i => (i%2==0));
 //filters out the desired elements and create a new array of them.
 console.log(results2);
 //Keeps the original items completely unchanged
+
