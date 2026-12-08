@@ -1,0 +1,4 @@
+let responseTime=500;
+let sla= 1000;
+let slaStatus = (responseTime<=sla ? "within SLA limit" : "not in SLA limit");
+console.log(`Response: ${responseTime} and slaStatus is ${slaStatus}`);

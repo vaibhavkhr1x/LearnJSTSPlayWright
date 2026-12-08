@@ -1,0 +1,5 @@
+let age = 30;
+
+let if_you_can_enjoy = (age>=18 ? (age>=25 ? "You can go to Vegas and Gamble" : "You can go to Vegas but can't Gamble") : "You can't go to Vegas");
+console.log(if_you_can_enjoy);
+console.log(`The age is ${age} and ${if_you_can_enjoy}`);
