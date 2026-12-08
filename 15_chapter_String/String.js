@@ -1,0 +1,16 @@
+let url = "www.io.com";
+let status = 'pass';
+let name = "Vaibhav";
+let msg = `Hello ${name}`;
+console.log(url);
+console.log(status);
+console.log(name);
+console.log(msg);
+console.log(String(200));
+console.log(String(true));
+console.log(String(null));
+let str = "Hello World!";
+console.log(str.length);
+console.log(str.charAt(0));
+console.log(str.charCodeAt(0));
+console.log(str[0]);
