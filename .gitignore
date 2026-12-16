@@ -1,4 +1,6 @@
 target/
 .idea/
 .vscode/
-*.iml
+node_modules/
+ELI5/
+Selenium Framework/

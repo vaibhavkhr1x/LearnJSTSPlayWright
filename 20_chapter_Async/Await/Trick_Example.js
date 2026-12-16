@@ -20,6 +20,6 @@ async function sequencer() {
     let c = await Promise.resolve("C");
     console.log(c);
     console.log("D");
-
+    
 }
-sequencer();
+sequencer(); 

@@ -1,4 +1,4 @@
-//Pre Increment - first value of a is increased by 1 and then assigned to b
+//Pre Increment - first value of a is increased by 1 and then assigned to b 
 
 let a = 10;
 b = ++a;

@@ -27,3 +27,4 @@ console.log(b); //{ name: 'H&K', type: { caliber: '0.22' } }
 console.log(a); //{ name: 'Beretta', type: { caliber: '9mm' } }
 //changes in b, even in the nested object, didnt impact a.
 //this is the example of deep copy
+

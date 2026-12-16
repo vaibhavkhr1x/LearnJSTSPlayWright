@@ -1,0 +1,24 @@
+{
+  "name": "playwright-ws",
+  "version": "1.0.0",
+  "description": "PLAYWRIGHT + JAVASCRIPT",
+  "keywords": [],
+  "homepage": "https://github.com/vaibhavkhr1x/LearnJSTSPlayWright#readme",
+  "bugs": {
+    "url": "https://github.com/vaibhavkhr1x/LearnJSTSPlayWright/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/vaibhavkhr1x/LearnJSTSPlayWright.git"
+  },
+  "license": "ISC",
+  "author": "Vaibhav Khare",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

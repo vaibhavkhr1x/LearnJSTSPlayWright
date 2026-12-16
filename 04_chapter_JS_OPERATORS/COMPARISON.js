@@ -1,4 +1,4 @@
-/*== === != !==
+/*== === != !== 
 == loose comparison, checks only value
 === strict comparison, checks value and type
 != loose comparison, checks only value

@@ -9,3 +9,4 @@ for(i=1;i<=n;i++){
     }
     console.log(stars);
 }
+// core logic - a row has (n-1) white spaces and 2*i-1 stars

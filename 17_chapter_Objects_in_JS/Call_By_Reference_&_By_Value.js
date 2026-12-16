@@ -1,8 +1,8 @@
 let a = 10;
 let b = a;
-console.log(a,b);
+console.log(a,b); 
 b = 99;
-console.log(a,b); //change in b didnt impact a because here b = a
+console.log(a,b); //change in b didnt impact a because here b = a 
                  //is call by value. works with primitive datatypes.
 
 //Object, Array, Function behave differently, they are called by reference.

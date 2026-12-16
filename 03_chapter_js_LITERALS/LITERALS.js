@@ -3,7 +3,7 @@ let height = 5.9; //Number literal
 let isStudent = true; //Boolean literal
 let hobbies = ["reading", "swimming"]; //Array literal
 let address = { street: "123 Main St", city: "Anytown" }; //Object literal
-let greet = function() { //Function literal
+let great = function() { //Function literal
   console.log("Hello!");
 }
 let nullValue = null; //Null literal

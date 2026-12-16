@@ -9,5 +9,5 @@ console.log(sumOfRows);
 
 //two functions used here, map() and reduce()
 
-let sumOfRows1 = mdarr.map(row => row.reduce((a,b) => a+b));
+//let sumOfRows1 = mdarr.map(row => row.reduce((a,b) => a+b));
 console.log(sumOfRows1);

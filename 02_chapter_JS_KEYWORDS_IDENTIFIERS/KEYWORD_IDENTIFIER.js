@@ -7,7 +7,7 @@ console.log($);
 var _ = 30;
 console.log(_);
 
-var vaibhav = 40;
+var vaibhav = 40;  
 console.log(vaibhav);
 
 var smallBig = 50;
@@ -17,13 +17,13 @@ var camelCase = 60;
 console.log(camelCase);
 
 var snake_case = 70;
-console.log(snake_case);
+console.log(snake_case);   
 
 var PascalCase = 80;
 console.log(PascalCase);
 
 var vaibhav123 = 90;
-console.log(vaibhav123);
+console.log(vaibhav123);    
 
 var vaibhav_123 = 100;
 console.log(vaibhav_123);

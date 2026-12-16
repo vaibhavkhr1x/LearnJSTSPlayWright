@@ -12,7 +12,7 @@ function apiCall(){
 async function runApiCall(){
     let response = await apiCall();
     console.log(response.status);
-
+    
 }
 
 runApiCall();

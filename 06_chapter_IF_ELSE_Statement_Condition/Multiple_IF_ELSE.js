@@ -1,4 +1,4 @@
-let marks = 56;
+let marks = -46;
 
 if(marks >100 || marks <0){
     console.log("Enter valid marks");

@@ -9,7 +9,7 @@ for(i=0;i<5;i++){
         else{
             pattern += "";
         }
-
+        
     }
     console.log(pattern);
 }

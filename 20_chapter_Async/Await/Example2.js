@@ -14,7 +14,7 @@ async function sequence() { //to keep it sequential, we using a async function
     await apiCall("logout"); //where all functions are declared await.
     await apiCall("login");
     await apiCall("dashboaard");
-
+    
 }
 
 sequence();

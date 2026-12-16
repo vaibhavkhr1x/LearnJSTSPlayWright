@@ -1,4 +1,4 @@
-// a multi dimensional array is an array of arrays,
+// a multi dimensional array is an array of arrays, 
 // like a table with rows and columns(grid).
 
 let matrix = [
